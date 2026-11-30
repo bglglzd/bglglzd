@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "scope": "Public owned non-fork non-archived repositories; profile excluded",
   "projects": [
     {
@@ -84,6 +84,14 @@
       "releases": 59
     },
     {
+      "name": "openlex-status",
+      "url": "https://github.com/bglglzd/openlex-status",
+      "languages": {
+        "HTML": 18877
+      },
+      "releases": 0
+    },
+    {
       "name": "pactspan",
       "url": "https://github.com/bglglzd/pactspan",
       "languages": {
@@ -150,8 +158,8 @@
     "Python": 925404,
     "JavaScript": 695257,
     "CSS": 210829,
+    "HTML": 130846,
     "Nix": 113681,
-    "HTML": 111969,
     "Shell": 83435,
     "NSIS": 37583,
     "PowerShell": 33411,
